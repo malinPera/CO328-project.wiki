@@ -27,6 +27,49 @@ In the grade report, only existing data is presented. No processing of data or c
 
 #### List of use cases
 
+* View Notice Board
+* View Courses
+* Search user
+* View grades
+* Add plug-in to web page
+
+#### Use Case Descriptions
+
+**Actor: Student**
+
+1) Use case: View Notice Board
+
+Precondition: Student is already logged in.
+
+Success scenario:
+1. Student will view the notice board.
+2. The system will present new events (Notices, added documents, deadlines) from all the courses the student has registered to.
+
+Alternative scenario:
+No new events since last login.
+1. System will notify the user.
+2. The use case ends.
+
+2) Use case: View courses
+
+Precondition: Student is already logged in.
+
+Success scenario:
+1. Student will select a course.
+2. System will display course content to the user.
+
+3) Use case: Search user
+
+Precondition: Student is already logged in.
+ 
+Success scenario:
+1. Student will enter a name of a person.
+2. System will present the account information of the entered person.
+
+Alternative scenario: 
+User enters a non-existing account name.
+1. System will notify the user that the person does not exist.
+2. Use case ends.
 
 
 
