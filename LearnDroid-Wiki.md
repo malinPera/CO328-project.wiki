@@ -45,30 +45,30 @@ Success scenario:
 1. Student will view the notice board.  
 2. The system will present new events (Notices, added documents, deadlines) from all the courses the student has registered to.  
 
-Alternative scenario:
-No new events since last login.
-1. System will notify the user.
+Alternative scenario:  
+No new events since last login.  
+1. System will notify the user.  
 2. The use case ends.
 
-2) Use case: View courses
+2) Use case: View courses  
 
 Precondition: Student is already logged in.
 
-Success scenario:
-1. Student will select a course.
+Success scenario:  
+1. Student will select a course.  
 2. System will display course content to the user.
 
 3) Use case: Search user
 
 Precondition: Student is already logged in.
  
-Success scenario:
-1. Student will enter a name of a person.
+Success scenario:  
+1. Student will enter a name of a person.  
 2. System will present the account information of the entered person.
 
-Alternative scenario: 
-User enters a non-existing account name.
-1. System will notify the user that the person does not exist.
+Alternative scenario:   
+User enters a non-existing account name.  
+1. System will notify the user that the person does not exist.  
 2. Use case ends.
 
 
