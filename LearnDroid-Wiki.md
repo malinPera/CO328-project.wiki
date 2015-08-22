@@ -71,6 +71,18 @@ User enters a non-existing account name.
 1. System will notify the user that the person does not exist.  
 2. Use case ends.
 
+4) Use case: View grades.  
+
+Precondition: Student is already logged in.  
+
+Success scenario:  
+1. Student will indicate that he/she wants to view his/her grades.  
+2. System will fetch the grades of the student from the server.
+3. System will present the grade report of the student.  
+
+Alternative scenario:  
+Unable to connect with the server.  
+1.System will notify the user that the grades are not accessible.
 
 
 
