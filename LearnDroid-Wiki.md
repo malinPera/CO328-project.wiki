@@ -31,7 +31,6 @@ In the grade report, only existing data is presented. No processing of data or c
 * View Courses
 * Search user
 * View grades
-* Add plug-in to web page
 
 #### Use Case Descriptions
 
