@@ -41,7 +41,7 @@ In the grade report, only existing data is presented. No processing of data or c
 
 Precondition: Student is already logged in.
 
-Success scenario:
+Success scenario:  
 1. Student will view the notice board.  
 2. The system will present new events (Notices, added documents, deadlines) from all the courses the student has registered to.  
 
