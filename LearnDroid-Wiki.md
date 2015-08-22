@@ -21,6 +21,14 @@ This project does not concern the functionalities user engage in after viewing t
 After searching for a particular user on the system, if user is found, whether a message is sent or not is not concerned.  
 In the grade report, only existing data is presented. No processing of data or calculations is done.
 
+## Product Requirements
+
+### Functional Requirements
+
+#### List of use cases
+
+
+
 
 
 
