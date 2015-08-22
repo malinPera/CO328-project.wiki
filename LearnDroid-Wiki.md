@@ -36,50 +36,50 @@ In the grade report, only existing data is presented. No processing of data or c
 
 **Actor: Student**
 
-1) Use case: View Notice Board
+**1) Use case:** View Notice Board
 
-Precondition: Student is already logged in.
+**Precondition:** Student is already logged in.
 
-Success scenario:  
+**Success scenario:**  
 1. Student will view the notice board.  
 2. The system will present new events (Notices, added documents, deadlines) from all the courses the student has registered to.  
 
-Alternative scenario:  
+**Alternative scenario:**  
 No new events since last login.  
 1. System will notify the user.  
 2. The use case ends.
 
-2) Use case: View courses  
+**2) Use case:** View courses  
 
-Precondition: Student is already logged in.
+**Precondition:** Student is already logged in.
 
-Success scenario:  
+**Success scenario:**  
 1. Student will select a course.  
 2. System will display course content to the user.
 
-3) Use case: Search user
+**3) Use case:** Search user
 
-Precondition: Student is already logged in.
+**Precondition:** Student is already logged in.
  
-Success scenario:  
+**Success scenario:**  
 1. Student will enter a name of a person.  
 2. System will present the account information of the entered person.
 
-Alternative scenario:   
+**Alternative scenario:**   
 User enters a non-existing account name.  
 1. System will notify the user that the person does not exist.  
 2. Use case ends.
 
-4) Use case: View grades.  
+**4) Use case:** View grades.  
 
-Precondition: Student is already logged in.  
+**Precondition:** Student is already logged in.  
 
-Success scenario:  
+**Success scenario:**  
 1. Student will indicate that he/she wants to view his/her grades.  
 2. System will fetch the grades of the student from the server.
 3. System will present the grade report of the student.  
 
-Alternative scenario:  
+**Alternative scenario:**
 Unable to connect with the server.  
 1.System will notify the user that the grades are not accessible.
 
