@@ -83,6 +83,22 @@ Alternative scenario:
 Unable to connect with the server.  
 1.System will notify the user that the grades are not accessible.
 
+### Non-functional Requirements  
+
+1. Reliability Requirements  
+The system must be available for service when requested by end-users. The failure rate – number of times the system fails to provide the services required by end-users – should be minimal. 
+ 
+2. Dependability Requirements
+The system should deliver a service that can justifiably be trusted by users. The end-users rely on the system to notify about new content in a correct and an efficient way.
+
+3. Response Requirements  
+The system should react to user input as quickly as possible. The user should be presented with the view of the notice board as soon as he/she logs in. Other functionalities should be efficient and quick as well.  
+
+4. Usability Requirements  
+A user should be able to learn to operate, provide input and interpret outputs of the system with ease. A well-formed graphical user-interface must be provided as well as informative error messages and well-structured user manuals.  
+
+5. Supportability Requirements
+Maintenance of the system should be easy. The plug-in should not be affected by regular Moodle updates. The LMS administrator should be able to add the plug-in to a web page without any difficulty.
 
 
 
