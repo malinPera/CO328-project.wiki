@@ -152,6 +152,8 @@ Maintenance of the system should be easy. The plug-in should not be affected by 
 * User  
 * Role  
 
+##Domain Model
 
+![](https://github.com/malinPera/CO328-project/blob/master/images/classDiagram_v3%20.png)
 
  
