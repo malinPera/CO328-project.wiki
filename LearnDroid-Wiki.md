@@ -103,4 +103,8 @@ A user should be able to learn to operate, provide input and interpret outputs o
 5. Supportability Requirements
 Maintenance of the system should be easy. The plug-in should not be affected by regular Moodle updates. The LMS administrator should be able to add the plug-in to a web page without any difficulty.
 
+##System Sequence Diagram
 
+###View Notice Board
+
+![](https://github.com/malinPera/CO328-project/blob/master/images/SSDviewNoticeBoard.png)
