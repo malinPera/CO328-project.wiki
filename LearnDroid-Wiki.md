@@ -105,23 +105,23 @@ Maintenance of the system should be easy. The plug-in should not be affected by 
 
 ##System Sequence Diagram
 
-####View Notice Board
+**View Notice Board**
 
 ![](https://github.com/malinPera/CO328-project/blob/master/images/SSDviewNoticeBoard.png)  
 
-####View Courses
+**View Courses**
 
 ![](https://github.com/malinPera/CO328-project/blob/master/images/SSDviewCourses.png)
 
-####View Grades
+**View Grades**
 
 ![](https://github.com/malinPera/CO328-project/blob/master/images/SSDViewGrades.png)
 
-####Search User
+**Search User**
 
 ![](https://github.com/malinPera/CO328-project/blob/master/images/SSDSearchUser.png)
 
-###List of domain objects identified from each use case.
+##List of domain objects identified from each use case.
 
 #####View Notice Board
 
