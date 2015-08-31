@@ -121,4 +121,37 @@ Maintenance of the system should be easy. The plug-in should not be affected by 
 
 ![](https://github.com/malinPera/CO328-project/blob/master/images/SSDSearchUser.png)
 
+###List of domain objects identified from each use case.
+
+1. View Notice Board
+
+* User  
+* Course  
+* Forum-Post  
+* Submission  
+* Event  
+* Quiz  
+* URL  
+* File  
+
+2. View Courses  
+
+* User  
+* Course
+
+3. View Grades  
+
+* User
+* Submission
+* Quiz  
+* Course  
+* Grade  
+
+4. Search User  
+
+* User  
+* Role  
+
+
+
  
