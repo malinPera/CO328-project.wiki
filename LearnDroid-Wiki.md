@@ -131,9 +131,9 @@ Maintenance of the system should be easy. The plug-in should not be affected by 
 * Submission  
 * Event  
 * Quiz  
-* URL  
+* URL
 * File  
-
+ 
 2. View Courses  
 
 * User
