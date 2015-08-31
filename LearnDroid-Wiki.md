@@ -25,6 +25,8 @@ In the grade report, only existing data is presented. No processing of data or c
 
 ### Functional Requirements
 
+![](https://github.com/malinPera/CO328-project/blob/master/images/usecasediagram.png)
+
 #### List of use cases
 
 * View Notice Board
