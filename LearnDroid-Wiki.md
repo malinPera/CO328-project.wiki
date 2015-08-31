@@ -136,7 +136,7 @@ Maintenance of the system should be easy. The plug-in should not be affected by 
 
 2. View Courses  
 
-* User  
+* User
 * Course
 
 3. View Grades  
@@ -144,7 +144,7 @@ Maintenance of the system should be easy. The plug-in should not be affected by 
 * User
 * Submission
 * Quiz  
-* Course  
+* Course
 * Grade  
 
 4. Search User  
