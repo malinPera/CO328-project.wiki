@@ -42,7 +42,8 @@ In the grade report, only existing data is presented. No processing of data or c
 
 **Success scenario:**  
 1. Student will view the notice board.  
-2. The system will present new events (Notices, added documents, deadlines) from all the courses the student has registered to.  
+2. The system will fetch new events (Notices, added documents, deadlines) corresponding to the student from the Moodle database.  
+3. The system will present new events from all the courses the student has registered to.  
 
 **Alternative scenario:**  
 No new events since last login.  
@@ -54,8 +55,10 @@ No new events since last login.
 **Precondition:** Student is already logged in.
 
 **Success scenario:**  
-1. Student will select a course.  
-2. System will display course content to the user.
+1. Student will view the course list.  
+2. Student will select a course.  
+3. The system will fetch course content from the Moodle database.  
+4. System will display course content to the user.
 
 **3) Use case:** Search user
 
@@ -76,7 +79,7 @@ User enters a non-existing account name.
 
 **Success scenario:**  
 1. Student will indicate that he/she wants to view his/her grades.  
-2. System will fetch the grades of the student from the server.
+2. System will fetch the grades of the student from the Moodle database.
 3. System will present the grade report of the student.  
 
 **Alternative scenario:**
@@ -99,6 +102,5 @@ A user should be able to learn to operate, provide input and interpret outputs o
 
 5. Supportability Requirements
 Maintenance of the system should be easy. The plug-in should not be affected by regular Moodle updates. The LMS administrator should be able to add the plug-in to a web page without any difficulty.
-
 
 
