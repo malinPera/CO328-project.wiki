@@ -123,7 +123,7 @@ Maintenance of the system should be easy. The plug-in should not be affected by 
 
 ###List of domain objects identified from each use case.
 
-1. View Notice Board
+#####View Notice Board
 
 * User  
 * Course  
@@ -134,12 +134,12 @@ Maintenance of the system should be easy. The plug-in should not be affected by 
 * URL
 * File  
  
-2. View Courses  
+#####View Courses  
 
 * User
 * Course
 
-3. View Grades  
+#####View Grades  
 
 * User
 * Submission
@@ -147,7 +147,7 @@ Maintenance of the system should be easy. The plug-in should not be affected by 
 * Course
 * Grade  
 
-4. Search User  
+#####Search User  
 
 * User  
 * Role  
