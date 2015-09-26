@@ -156,6 +156,6 @@ Maintenance of the system should be easy. The plug-in should not be affected by 
 
 ##Domain Model
 
-![](https://github.com/malinPera/CO328-project/blob/master/images/classDiagram_v3%20.png)
+![](https://github.com/malinPera/CO328-project/commit/878c27bc6006b3922dd4f08e700d116181238810)
 
  
