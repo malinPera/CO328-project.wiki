@@ -233,15 +233,15 @@ In the current implementation online viewers can be seen separately. Although th
 
 The principals taught in the course turned out to be very useful when designing and implementing our product.  
 
-1. Defining and writing use cases  
+#####Defining and writing use cases  
 
 The principles learned under use cases were very useful in deciding the features and how they need to handled. This helped us to separate the design and the implementation details clearly from the requirements and come up with a better foundation for our product.  
 
-2. Product design  
+#####Product design  
 
 The content under this section guided us to design the product more effectively. Using its guidelines we were able to break the product into UI later, application layer, domain layer and infrastructure layer and identify the conceptual classes that are required satisfy the requirements.  
 
-3. Product testing  
+#####Product testing  
 
 Using the principles learned under testing we were able to identify some serious errors that existed in our implementation and correct them. Hence the final product functioned exactly as required.  
 
