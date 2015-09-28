@@ -191,17 +191,17 @@ Grades are not always viewed by the user and therefore it does not need to be sh
 
 ###Third party resources  
 
-1. Real time suggestions  
+#####Real time suggestions  
 
 * Ajax technologies   
 Ajax was used to communicate with the server in the background. While the user is typing a name of another user, using this technology data were sent received from the server without refreshing the page.  
 
-2. Popup-style dialog window for displaying grades  
+#####Popup-style dialog window for displaying grades  
 
 * Modal box  
 Modal box technology was used to develop the pop up window to display the grades. The template provided at http://www.webdesignerdepot.com/2012/10/creating-a-modal-window-with-html5-and-css3/ is used for this.  
 
-3. Collapsible notice board  
+#####Collapsible notice board  
 
 * HTML accordion view  
 Accordion view is used to display the content of the notice board. This was developed using the tutorials and templates provided at the following links.  
