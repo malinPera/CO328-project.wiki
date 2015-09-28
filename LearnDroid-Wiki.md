@@ -158,4 +158,26 @@ Maintenance of the system should be easy. The plug-in should not be affected by 
 
 ![](https://github.com/malinPera/CO328-project/blob/878c27bc6006b3922dd4f08e700d116181238810/images/ClassDiagram_v3.png)
 
+###Business Constraints  
+
+Since the implementation was done using data queried from the Moodle database, there is a direct interaction between the system and the Moodle database. But, content of the Moodle database is not modified through this system. This can be identified as a business constraint of the system.  
+
+###Aggregates  
+
+As mentioned above, the functionality of this system is to query data from the Moodle database and present them to the user. Moodle functionalities are out of the scope of this system. Therefore, there are no data modifications carried out by users of the system or by objects within the system. Because of that, there was no need to implement any aggregates for this system.   
+
+##Implementation  
+
+###Service objects at the infrastructure layer  
+
+The only external resource used in this implementation is the Moodle database. Also the only operation we are interested is querying data from it. (i.e. all CRUD operations do not have to be considered).  
+
+Therefore several service objects were made to query the data.  
+
+	droid_assign: This object consists of a method that retrieves the data related to assignments from the moodle data base. This is called in submission class when creating a submission object.
+	droid_courses: This consists of a method that retrieves the data of courses from the moodle data base. This is called in course class when creating a course object.	  
+        droid_forums and added_file: These consist of methods that retrieves the data related to forum updates and file updates from the moodle data base. This is called in events class when creating an event object.  
+        droid_quiz: This object consists of a method that retrieves the data related to quizzes from the moodle data base. This is called in quiz class when creating a quiz object.
+  
+
  
