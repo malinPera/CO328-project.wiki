@@ -174,10 +174,10 @@ The only external resource used in this implementation is the Moodle database. A
 
 Therefore several service objects were made to query the data.  
 
-	droid_assign: This object consists of a method that retrieves the data related to assignments from the moodle data base. This is called in submission class when creating a submission object.
-	droid_courses: This consists of a method that retrieves the data of courses from the moodle data base. This is called in course class when creating a course object.	  
-        droid_forums and added_file: These consist of methods that retrieves the data related to forum updates and file updates from the moodle data base. This is called in events class when creating an event object.  
-        droid_quiz: This object consists of a method that retrieves the data related to quizzes from the moodle data base. This is called in quiz class when creating a quiz object.
+*droid_assign: This object consists of a method that retrieves the data related to assignments from the moodle data base. This is called in submission class when creating a submission object.
+*droid_courses: This consists of a method that retrieves the data of courses from the moodle data base. This is called in course class when creating a course object.	  
+*droid_forums and added_file: These consist of methods that retrieves the data related to forum updates and file updates from the moodle data base. This is called in events class when creating an event object.  
+*droid_quiz: This object consists of a method that retrieves the data related to quizzes from the moodle data base. This is called in quiz class when creating a quiz object.
   
 
  
