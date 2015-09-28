@@ -187,7 +187,64 @@ The accordion view is used in the notice board so that all the content will not 
 
 Real time suggestions are introduced in ‘Search user’ so that the user will not have to type and wait. Instead he/she can see whether the expected user is present in the list while typing. Also the suggestions include results that closely resemble with the user’s input, so that the user does not have to worry about spelling the name correctly.   
 
-Grades are not always viewed by the user and therefore it does not need to be shown every time the user logs in. also when the user does width to see his/her grades it will be nice to have them all in one please. Hence a pop up-style dialog window is used to display the user’s grades. In addition grades for all assignments and quizzes are shown in one place so that the user will not have to go to each course page looking for them.
+Grades are not always viewed by the user and therefore it does not need to be shown every time the user logs in. also when the user does width to see his/her grades it will be nice to have them all in one please. Hence a pop up-style dialog window is used to display the user’s grades. In addition grades for all assignments and quizzes are shown in one place so that the user will not have to go to each course page looking for them.  
+
+###Third party resources  
+
+1. Real time suggestions  
+
+* Ajax technologies   
+Ajax was used to communicate with the server in the background. While the user is typing a name of another user, using this technology data were sent received from the server without refreshing the page.  
+
+2. Popup-style dialog window for displaying grades  
+
+* Modal box  
+Modal box technology was used to develop the pop up window to display the grades. The template provided at http://www.webdesignerdepot.com/2012/10/creating-a-modal-window-with-html5-and-css3/ is used for this.  
+
+3. Collapsible notice board  
+
+* HTML accordion view  
+Accordion view is used to display the content of the notice board. This was developed using the tutorials and templates provided at the following links.  
+
+http://codepen.io/abergin/pen/ihlDf  
+http://uniondesign.ca/simple-accordion-without-jquery-ui/
+
+##Retrospective  
+
+###Limitations in the design and implementation  
+
+* Limitations in design  
+
+This product was designed to address the lack the of user friendliness of the Moodle home page. Although it managed to address the main concerns, some of the less used features and services provided in the original Moodle design were not included in this design.  
+
+This product is built to comply with the latest version of Moodle. (Version 2.9). As a result it uses the latest Moodle database schema. Hence this product MAY NOT work as intended with older versions of Moodle. In addition, if the current Moodle database schema is going to be updated, some parts of the source code of this product requires to be updated by the developers.  
+
+There are 17 different tools in the Moodle resources list (eg: Assignment, quiz, chat, database, etc.) but only few are used frequently. Although we have implemented the notice board to notify users about frequent resources (eg: Notify about a newly updated file) it will not do the same for every resource. (eg: if a chat has been started, it will NOT be notified).   
+
+* Limitations in implementation    
+
+The biggest limitation is that this product does not let users to customize their home page (i.e. move objects). Although this already available with the current Moodle interface, this option was not included in the product as it was not included in the main requirements.  
+
+Although users can include their own custom built objects as ‘blocks’ in Moodle, this option is not included in this implementation. In order to do this separate objects needs to be defined and many alterations needs to be done to the existing code.   
+
+In the current implementation online viewers can be seen separately. Although this is quite useful, this is not available in this product as it was not included as a requirement.  
+
+###Usefulness of the course  
+
+The principals taught in the course turned out to be very useful when designing and implementing our product.  
+
+1. Defining and writing use cases  
+
+The principles learned under use cases were very useful in deciding the features and how they need to handled. This helped us to separate the design and the implementation details clearly from the requirements and come up with a better foundation for our product.  
+
+2. Product design  
+
+The content under this section guided us to design the product more effectively. Using its guidelines we were able to break the product into UI later, application layer, domain layer and infrastructure layer and identify the conceptual classes that are required satisfy the requirements.  
+
+3. Product testing  
+
+Using the principles learned under testing we were able to identify some serious errors that existed in our implementation and correct them. Hence the final product functioned exactly as required.  
+
 
 
  
