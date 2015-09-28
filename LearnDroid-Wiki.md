@@ -174,10 +174,20 @@ The only external resource used in this implementation is the Moodle database. A
 
 Therefore several service objects were made to query the data.  
 
-*droid_assign: This object consists of a method that retrieves the data related to assignments from the moodle data base. This is called in submission class when creating a submission object.
-*droid_courses: This consists of a method that retrieves the data of courses from the moodle data base. This is called in course class when creating a course object.	  
+*droid_assign: This object consists of a method that retrieves the data related to assignments from the moodle data base. This is called in submission class when creating a submission object.  
+*droid_courses: This consists of a method that retrieves the data of courses from the moodle data base. This is called in course class when creating a course object.	    
 *droid_forums and added_file: These consist of methods that retrieves the data related to forum updates and file updates from the moodle data base. This is called in events class when creating an event object.  
-*droid_quiz: This object consists of a method that retrieves the data related to quizzes from the moodle data base. This is called in quiz class when creating a quiz object.
-  
+*droid_quiz: This object consists of a method that retrieves the data related to quizzes from the moodle data base. This is called in quiz class when creating a quiz object.  
+
+###User experience considerations  
+
+The main goal of our project is to build a much more user friendly home page for Moodle. As a result we have added many features that facilitate these requirements.  
+
+The accordion view is used in the notice board so that all the content will not be displayed, taking a lot of space in the window. Instead it will guarantee a summarized view of home page and the user can expand the section they wish to view. The content in any group is categorized course wise. To relieve the user from the burden of expanding every section a feature has been added that changes the colour of the title bar of a section when an update has occurred under that section. (eg: if a forum update has occurred the colour of the title bar of ‘new forums’ turns to red). Also content that is too old are not shown so that the user will not find the contents crowded.  
+
+Real time suggestions are introduced in ‘Search user’ so that the user will not have to type and wait. Instead he/she can see whether the expected user is present in the list while typing. Also the suggestions include results that closely resemble with the user’s input, so that the user does not have to worry about spelling the name correctly.   
+
+Grades are not always viewed by the user and therefore it does not need to be shown every time the user logs in. also when the user does width to see his/her grades it will be nice to have them all in one please. Hence a pop up-style dialog window is used to display the user’s grades. In addition grades for all assignments and quizzes are shown in one place so that the user will not have to go to each course page looking for them.
+
 
  
